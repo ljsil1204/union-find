@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="union-find.vcxproj" Id="b2734576-fed9-467f-b47b-4c7a19b8bede" />
+</Solution>
